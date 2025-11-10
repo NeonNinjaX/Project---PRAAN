@@ -1,0 +1,80 @@
+/* Styles for PatientCard.jsx */
+.patient-card {
+  background-color: #1f2937; /* gray-800 */
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  border-left-width: 4px;
+  transition: transform 0.2s;
+}
+.patient-card:hover {
+  transform: scale(1.05);
+}
+
+/* === RISK STYLES === */
+.risk-high { border-color: #ef4444; } /* red-500 */
+.risk-medium { border-color: #f59e0b; } /* yellow-500 */
+.risk-low { border-color: #22c55e; } /* green-500 */
+
+.tag-high { background-color: #450a0a; color: #f87171; }
+.tag-medium { background-color: #452c0a; color: #facc15; }
+.tag-low { background-color: #0d3b21; color: #4ade80; }
+
+.text-high { color: #f87171; }
+.text-medium { color: #facc15; }
+.text-low { color: #4ade80; }
+/* === END RISK STYLES === */
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+.patient-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.risk-tag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.patient-info {
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+.risk-score {
+  margin-top: 1rem;
+}
+.risk-label {
+  color: #d1d5db;
+  font-weight: 600;
+  display: inline;
+}
+.risk-value {
+  margin-left: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.vitals-grid {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  text-align: center;
+}
+.vital-box {
+  background-color: #374151; /* gray-700 */
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+}
+.vital-label {
+  font-size: 0.75rem;
+  color: #22d3ee; /* cyan-400 */
+}
+.vital-value {
+  font-size: 1.125rem;
+  font-weight: 700;
+}

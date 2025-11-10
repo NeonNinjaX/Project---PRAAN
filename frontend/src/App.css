@@ -1,0 +1,28 @@
+/* Styles for App.jsx */
+.app-container {
+  min-height: 100vh;
+  padding: 2rem;
+}
+.app-header {
+  margin-bottom: 2rem;
+}
+.title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #22d3ee; /* cyan-400 */
+}
+.subtitle {
+  font-size: 1.125rem;
+  color: #9ca3af; /* gray-400 */
+}
+.ward-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.patient-grid {
+  display: grid;
+  /* This makes it responsive for mentors */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
